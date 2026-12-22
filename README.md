@@ -1,8 +1,3 @@
-## Hi there 👋
-
-<!--
-**WyattN-Tech/WyattN-Tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # Hi, I'm Wyatt Nelson 👋
 
 I'm a Management Information Systems student at Bellevue University, graduating in June 2027.
